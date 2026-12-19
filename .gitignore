@@ -1,0 +1,14 @@
+.venv/
+.ruff_cache/
+__pycache__/
+data/
+*.csv
+*.zip
+*.npz
+catboost_info/
+*.npy
+*.pyc
+.env
+.env.*
+.ipynb_checkpoints/
+.pytest_cache/
